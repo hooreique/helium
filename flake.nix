@@ -1,5 +1,5 @@
 {
-  description = "Helium browser 0.19.3.1 for x86_64-linux";
+  description = "Helium browser 0.23.4.1 for x86_64-linux";
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   inputs.spoofdpium.url = "github:hooreique/spoofdpium";
 
